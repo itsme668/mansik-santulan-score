@@ -6,7 +6,7 @@
     ["localhost", "127.0.0.1"].includes(window.location.hostname);
   const API_BASE = isLocalPage
     ? "http://127.0.0.1:8000"
-    : "https://mansik-santulan-score-ydsp.onrender.com";
+    : "https://mansik-santulan-score.onrender.com";
 
   const form = document.getElementById("predict-form");
   const submitBtn = document.getElementById("submit-btn");
